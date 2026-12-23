@@ -1,0 +1,51 @@
+{
+  "git": {
+    "gst": "git status",
+    "ga": "git add -A",
+    "gd": "git diff",
+    "gb": "git branch -a",
+    "gco": "git checkout",
+    "gundo": "git reset --soft HEAD~1"
+  },
+  "python": {
+    "venv": "python -m venv .venv",
+    "activate": ".\\.venv\\Scripts\\Activate.ps1",
+    "pir": "python -m pip install -r requirements.txt",
+    "pie": "python -m pip install -e .",
+    "freeze": "python -m pip freeze",
+    "serve": "python -m http.server"
+  },
+  "win": {
+    "sysinfo": "Get-ComputerInfo",
+    "procs": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 15",
+    "flushdns": "ipconfig /flushdns",
+    "ipall": "ipconfig /all",
+    "hosts": "notepad $env:SystemRoot\\System32\\drivers\\etc\\hosts"
+  },
+  "node": {
+    "ni": "npm install",
+    "nd": "npm run dev",
+    "nb": "npm run build",
+    "nt": "npm test",
+    "nout": "npm outdated"
+  },
+  "docker": {
+    "dps": "docker ps",
+    "dimg": "docker images",
+    "dup": "docker compose up -d",
+    "ddown": "docker compose down",
+    "dlogs": "docker compose logs -f"
+  },
+  "network": {
+    "ping8": "ping 8.8.8.8",
+    "dns": "nslookup",
+    "trace": "tracert",
+    "netstat": "netstat -ano",
+    "testport": "Test-NetConnection"
+  },
+  "hackclub": {
+    "hcgh": "Start-Process https://github.com/hackclub",
+    "hcevents": "Start-Process https://events.hackclub.com",
+    "hchelp": "Start-Process https://help.hackclub.com"
+  }
+}
